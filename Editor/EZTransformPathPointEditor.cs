@@ -47,7 +47,7 @@ namespace EZhex1991.EZAnimation
             Handles.matrix = Matrix4x4.TRS(pathPoint.transform.position, pathPoint.transform.rotation, Vector3.one);
 
             Handles.color = Color.green;
-            Vector3 startTangent = Handles.FreeMoveHandle(pathPoint.startTangent, Quaternion.identity, HandleUtility.GetHandleSize(pathPoint.startTangent) * 0.15f, Vector3.zero, Handles.SphereHandleCap);
+            var fmh_50_83_639325061726636014 = Quaternion.identity; Vector3 startTangent = Handles.FreeMoveHandle(pathPoint.startTangent, HandleUtility.GetHandleSize(pathPoint.startTangent) * 0.15f, Vector3.zero, Handles.SphereHandleCap);
             if (startTangent != pathPoint.startTangent)
             {
                 Undo.RegisterCompleteObjectUndo(pathPoint, "Change StartTangent");
@@ -58,7 +58,7 @@ namespace EZhex1991.EZAnimation
             Handles.DrawDottedLine(Vector3.zero, pathPoint.startTangent, 1);
 
             Handles.color = Color.red;
-            Vector3 endTangent = Handles.FreeMoveHandle(pathPoint.endTangent, Quaternion.identity, HandleUtility.GetHandleSize(pathPoint.endTangent) * 0.15f, Vector3.zero, Handles.SphereHandleCap);
+            var fmh_61_79_639325061726672207 = Quaternion.identity; Vector3 endTangent = Handles.FreeMoveHandle(pathPoint.endTangent, HandleUtility.GetHandleSize(pathPoint.endTangent) * 0.15f, Vector3.zero, Handles.SphereHandleCap);
             if (endTangent != pathPoint.endTangent)
             {
                 Undo.RegisterCompleteObjectUndo(pathPoint, "Change EndTangent");
